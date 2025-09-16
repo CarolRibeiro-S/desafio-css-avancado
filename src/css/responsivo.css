@@ -1,0 +1,45 @@
+@media(max-width: 1200px){
+    body{
+        background-size: 100% 50%;
+        height: auto;
+    }
+    .container{
+        flex-direction: column;
+        text-align: center;
+        margin: 0 30px;
+    }
+
+    .container .informacoes .titulo{
+        font-size: 2.8rem;
+    }
+
+    .container .informacoes .texto{
+        font-size: 1.6rem;
+    }
+
+    .container .informacoes .btn-registrar{
+        padding: 15px 90px;
+    }
+
+    .rodape{
+        justify-content: center;
+        margin: 50px 0;
+    }
+
+    .rodape .redes-sociais a{
+        width: 35px;
+        height: 35px;
+        font-size: 1.5rem;
+    }
+}
+
+@media(max-width: 375px){
+    body{
+        background-image: url(../images/bg-mobile.svg);
+    }
+
+    .cabecalho .logo{
+        width: 150px;
+        margin: 30px;
+    }
+}
